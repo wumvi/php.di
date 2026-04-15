@@ -7,6 +7,5 @@ services:
       context: ./
     network_mode: host
     working_dir: /app/
-    command: "/usr/bin/runsvdir -P /etc/service"
     volumes:
       - './:/app/'
